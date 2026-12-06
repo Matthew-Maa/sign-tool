@@ -1,0 +1,6304 @@
+{
+ "schema_version": 2,
+ "updated_at": "2026-12-06",
+ "status_labels": {
+  "approved": "已校对",
+  "source_checked": "来源已核",
+  "needs_review": "待校对",
+  "missing_media": "待补资源"
+ },
+ "entries": {
+  "桥": {
+   "img": "txt004_117_be8469b186.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "下": {
+   "img": "txt009_84_615e705772.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "水": {
+   "img": "txt006_429_0774e794be.jpeg",
+   "alts": [
+    "75_8e2ce26ed5.jpeg",
+    "pdf_23f18f0d7c.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "滴": {
+   "img": "txt005_267_946d634c68.jpeg",
+   "alts": [
+    "pdf_ef277bfbbf.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "我": {
+   "img": "txt008_187_864f691c42.jpeg",
+   "alts": [
+    "1_be1106d85a.png",
+    "pdf_07a2e94bd1.jpeg",
+    "pdf_853d66fded.jpeg",
+    "pdf_e8f4b674d4.png",
+    "pdf_f17e0be4a2.jpeg",
+    "pdf_6b8fd19437.jpeg",
+    "pdf_93f1e0be46.jpeg",
+    "pdf_8fa6fbb7a0.png",
+    "pdf_6ae09ba757.png",
+    "pdf_0eb79c2766.jpeg",
+    "pdf_4806213e34.jpeg",
+    "pdf_e9e873c38a.png",
+    "pdf_ef19d987ef.png",
+    "pdf_61e43cab89.png",
+    "pdf_4d3e6bada4.png",
+    "pdf_70514e9487.png",
+    "pdf_9853fbcb0e.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "入迷": {
+   "img": "txt005_79_bc53557e59.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "吻": {
+   "img": "txt008_176_9c668aa2b3.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "你": {
+   "img": "txt001_79_da283fa192.jpeg",
+   "alts": [
+    "1_36ddad2c5d.png",
+    "4_4d7a4e9f67.png",
+    "1_3e43bdac36.jpeg",
+    "126_0dde8b135d.jpeg",
+    "pdf_d5fd36f31f.jpeg",
+    "pdf_877070237f.jpeg",
+    "pdf_e5ff908eb1.jpeg",
+    "pdf_4a687ef7b0.jpeg",
+    "pdf_73036a54d4.jpeg",
+    "pdf_c3e7f6e9c9.jpeg",
+    "pdf_547f799909.png",
+    "pdf_5d65fdaa53.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "柳": {
+   "img": "txt005_243_5fe683953f.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "秘密": {
+   "img": "txt006_147_c37e4fffd5.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "多": {
+   "img": "txt008_472_0437b57a9e.jpeg",
+   "alts": [
+    "2_51fe2fdaa3.jpeg",
+    "pdf_7193b8c87d.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": "重复体（多++）图，原为独立词条（多++，图 pdf_7193b8c87d.jpeg）"
+  },
+  "人": {
+   "img": "txt005_18_ca92fdc34d.jpeg",
+   "alts": [
+    "1_134ece06e7.png",
+    "pdf_8a26336cda.png",
+    "pdf_155ca2d313.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "姑娘": {
+   "img": "txt001_138_e8545ac9d1.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "思念": {
+   "img": "txt009_146_71a5a840ee.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "变成": {
+   "img": "img_ae47d7965f.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "回忆": {
+   "img": "txt002_303_b052084419.jpeg",
+   "alts": [
+    "pdf_eb60396919.jpeg",
+    "pdf_7e18b8e3ab.png",
+    "pdf_be78a44137.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "跟随": {
+   "img": "txt001_104_1c39313ced.jpeg",
+   "alts": [
+    "pdf_6646a8280d.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "云": {
+   "img": "txt001_444_c0204c20a5.jpeg",
+   "alts": [
+    "txt001_444_6497cfc0fa.jpeg",
+    "116_1d92b16861.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "到": {
+   "img": "txt008_143_0efe8354ec.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "哪里": {
+   "img": "txt006_159_49bacc0a91.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "过去": {
+   "img": "txt001_191_5330548e28.jpeg",
+   "alts": [
+    "pdf_4806213e34.jpeg",
+    "pdf_7f90b2e02e.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "让": {
+   "img": "txt004_182_6ea727cbd0.jpeg",
+   "alts": [
+    "1_09e16979ba.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "痛苦": {
+   "img": "txt007_264_1d9c35e31b.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "为什么": {
+   "img": "txt008_130_07484cee68.jpeg",
+   "alts": [
+    "pdf_069bc70ab0.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "只": {
+   "img": "txt002_256_24745362fc.jpeg",
+   "alts": [
+    "1_0009ea3a01.png",
+    "pdf_bbff4a401b.jpeg",
+    "pdf_2c4f28685a.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "剩余": {
+   "img": "txt006_220_e09e259cf3.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "像": {
+   "img": "txt009_158_b74e778a97.jpeg",
+   "alts": [
+    "pdf_3ff68ac854.jpeg",
+    "pdf_a6b6f4d166.png",
+    "pdf_5b38dee491.png",
+    "pdf_1028b00f38.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": "句式「像……一样」图，原为独立词条（像……一样，图 pdf_1028b00f38.jpeg）"
+  },
+  "大雨": {
+   "img": "txt008_60_bceab8636f.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "流泪": {
+   "img": "txt004_153_7fba61c8a9.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "泪": {
+   "img": "2025-10-04001758_709011f39b.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "不": {
+   "img": "txt006_444_d90c1ee886.jpeg",
+   "alts": [
+    "1_ae2819edf0.png",
+    "pdf_7b2bc4f7a0.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "听": {
+   "img": "txt007_211_c03fc48ec5.jpeg",
+   "alts": [
+    "txt007_211_ac95af2d72.jpeg",
+    "1_a1c7cae5f7.png",
+    "147_71736412e0.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "夜晚": {
+   "img": "txt008_52_b32c1513b8.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "风": {
+   "img": "txt010_187_53da6cd530.jpeg",
+   "alts": [
+    "37_d33bcec455.jpeg",
+    "58_82cf34417e.jpeg",
+    "pdf_474f7ff89f.jpeg",
+    "pdf_c11044caa4.png",
+    "pdf_d0af492ac9.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": "方向变体（风+朝向自己）图，原为独立词条（风+朝向自己，图 pdf_d0af492ac9.jpeg）"
+  },
+  "吹笛": {
+   "img": "txt008_187_eef9bee428.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "破碎": {
+   "img": "txt003_163_909fa14370.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "缝补": {
+   "img": "txt010_209_c4660c8ed2.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "怎么": {
+   "img": "txt002_34_8e3d0c54be.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "看": {
+   "img": "txt004_37_293c228290.jpeg",
+   "alts": [
+    "txt004_37_d3a0c79352.jpeg",
+    "txt004_37_292a013fee.jpeg",
+    "6_427f4417fc.png",
+    "141_d5b0198db7.jpeg",
+    "pdf_965b92e189.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "眼睛": {
+   "img": "txt001_47_3bb5770c99.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "愣神": {
+   "img": "txt010_6_f9bf03cd13.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "说": {
+   "img": "txt006_459_73dd960319.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "分离": {
+   "img": "txt010_157_b29b59289d.jpeg",
+   "alts": [
+    "pdf_7ffa7bdc67.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "容易": {
+   "img": "txt005_63_e30124bf86.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "很": {
+   "img": "txt002_527_20bd087de5.jpeg",
+   "alts": [
+    "1_ff779efc4d.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "就": {
+   "img": "txt003_471_b734b9ba1a.jpeg",
+   "alts": [
+    "pdf_8c5e07d9b1.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "泪滴": {
+   "img": "2025-10-04001758_709011f39b.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "忘记": {
+   "img": "txt008_74_bd9463c861.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "停止": {
+   "img": "txt007_221_e3b6c1c0fe.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "这": {
+   "img": "txt002_120_fbefc18c2b.jpeg",
+   "alts": [
+    "81_82d96084d1.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "想法": {
+   "img": "txt006_473_509a51ab1a.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "想": {
+   "img": "txt006_473_509a51ab1a.jpeg",
+   "alts": [
+    "pdf_9cd72cdb37.jpeg",
+    "pdf_c2c5a628fc.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "要": {
+   "img": "txt001_107_93bfea4634.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "占据": {
+   "img": "txt002_61_b83fbeaa73.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "美": {
+   "img": "txt006_111_ca8914e31a.jpeg",
+   "alts": [
+    "1_2db863bd80.png",
+    "pdf_4bf33d0b08.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "一切": {
+   "img": "txt008_385_f761b67064.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "责怪": {
+   "img": "txt002_33_ec937869c1.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "没必要": {
+   "img": "txt006_83_59750fa282.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "狐狸": {
+   "img": "txt002_176_308897fa84.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "被": {
+   "img": "txt006_217_39e78c66a1.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "抓住": {
+   "img": "txt006_443_bf7108eeb0.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "猜": {
+   "img": "txt007_3_4d8f48e4e2.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "伤心": {
+   "img": "txt001_38_46a5989e49.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "兔子": {
+   "img": "txt007_315_c66ffc8a69.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "狡猾": {
+   "img": "txt003_282_9b52fb004f.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "笨": {
+   "img": "txt006_234_835eb84de6.jpeg",
+   "alts": [
+    "1_a9ff840aeb.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "知道": {
+   "img": "txt002_216_3a422c70cf.jpeg",
+   "alts": [
+    "pdf_7374217d26.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "爱": {
+   "img": "txt005_29_ebc3423bff.jpeg",
+   "alts": [
+    "1_5460a317db.png",
+    "pdf_c5f8f07edb.png",
+    "pdf_5ee6e29687.png",
+    "pdf_ad8dc43ff8.png",
+    "pdf_4a18e98978.png",
+    "pdf_db38cd2ec9.png",
+    "pdf_99f794fa2f.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "关于": {
+   "img": "txt001_259_c84f7ee390.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "都": {
+   "img": "txt008_385_4ff2105c4e.jpeg",
+   "alts": [
+    "pdf_a968cd30c3.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "说说": {
+   "img": "txt006_459_69b35fe392.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "仍然": {
+   "img": "txt005_49_e09693cb21.jpeg",
+   "alts": [
+    "pdf_b411119aee.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "年轻": {
+   "img": "txt004_146_d3f4dd5e47.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "好像": {
+   "img": "txt009_158_32c3f2fc8d.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "时间": {
+   "img": "txt006_255_2a6b574c53.jpeg",
+   "alts": [
+    "85_7787f3dbf5.jpeg",
+    "pdf_b271ec4521.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "变化": {
+   "img": "txt006_307_0e4d85ef56.jpeg",
+   "alts": [
+    "pdf_b60da38eac.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "没有": {
+   "img": "txt006_95_38bf5cada4.jpeg",
+   "alts": [
+    "pdf_e8caa63500.jpeg",
+    "pdf_73576f46bd.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "望": {
+   "img": "txt008_75_2009375dc8.jpeg",
+   "alts": [
+    "125_2a2a02fb4a.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "背影": {
+   "img": "txt006_215_d75b6a7ac4.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "去": {
+   "img": "txt004_219_5a9f8d3c9c.jpeg",
+   "alts": [
+    "1_4b85971232.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "远": {
+   "img": "txt001_418_34b72413b4.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "希望": {
+   "img": "txt009_32_f6af9ce1cd.jpeg",
+   "alts": [
+    "pdf_59051c3ea7.png",
+    "pdf_3739010d75.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "那时": {
+   "img": "txt001_5_106342ab47.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "在": {
+   "img": "txt002_10_27cd42a523.jpeg",
+   "alts": [
+    "32_845fab7f74.jpeg",
+    "12_11b89850f1.png",
+    "pdf_d181121dc6.jpeg",
+    "pdf_68ba798ffc.png",
+    "pdf_269bcfcf1e.png",
+    "pdf_51653aaf0d.png",
+    "pdf_9f8564c9db.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "人群": {
+   "img": "txt005_25_4d4545702f.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "立刻": {
+   "img": "txt004_166_63f391685e.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "发现": {
+   "img": "txt010_20_729c6b5df6.jpeg",
+   "alts": [
+    "pdf_9e8a0f73ac.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "能": {
+   "img": "txt004_94_9e84503446.jpeg",
+   "alts": [
+    "1_922a6c6c23.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "坠": {
+   "img": "txt002_436_c6f3261aa9.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "固执": {
+   "img": "txt003_527_8f460d5f16.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "趣味": {
+   "img": "txt009_318_05ccd99f37.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "句子": {
+   "img": "txt003_496_eacae2f738.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "节奏": {
+   "img": "9787508092515_0061_0229_9e50227b78.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "排比": {
+   "img": "txt003_9_271df5e426.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "反复": {
+   "img": "txt010_66_9ffab1750d.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "叹气": {
+   "img": "txt005_24_3cc4180e23.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "无聊": {
+   "img": "txt008_215_dd9f67ca2a.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "解释": {
+   "img": "txt003_352_383e79234b.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "语言": {
+   "img": "1_a74a31abd8.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "心": {
+   "img": "1_e85d198b16.png",
+   "alts": [
+    "2_4da93b3d68.png",
+    "pdf_e5ff908eb1.jpeg",
+    "pdf_3ee6d1ba82.jpeg",
+    "pdf_bb37ef15c8.jpeg",
+    "pdf_d5fd36f31f.jpeg",
+    "pdf_88b13d58e2.jpeg",
+    "pdf_bb5fb69671.jpeg",
+    "pdf_af3f4d03aa.png",
+    "pdf_dace2cc890.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "不一样": {
+   "img": "1_ae95cd583c.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "真": {
+   "img": "1_6dab9aaeff.png",
+   "alts": [
+    "pdf_59051c3ea7.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "不是": {
+   "img": "1_f32f29da41.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "祝愿": {
+   "img": "1_66d2d19777.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "阻挡": {
+   "img": "1_6298d71af2.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "爱情": {
+   "img": "1_ff026130db.png",
+   "alts": [
+    "pdf_c52b90906b.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "改变": {
+   "img": "1_6e977b2c94.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "不能": {
+   "img": "1_7546205a51.png",
+   "alts": [
+    "pdf_20158c54b3.jpeg",
+    "pdf_30cb2e6f82.jpeg",
+    "pdf_755176766e.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "开始": {
+   "img": "1_98e5f844a6.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "有": {
+   "img": "1_593b822d7a.png",
+   "alts": [
+    "pdf_c744058f02.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "结束": {
+   "img": "1_f7e2d84e79.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "为": {
+   "img": "1_d9b1f1b0f4.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "我们": {
+   "img": "1_91b6e96d82.png",
+   "alts": [
+    "pdf_8dd86d59cc.jpeg",
+    "pdf_88b13d58e2.jpeg",
+    "pdf_7c80704e97.jpeg",
+    "pdf_9cae39d43a.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "祈祷": {
+   "img": "1_33af6c5d51.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "安定": {
+   "img": "1_37d0229c5a.png",
+   "alts": [
+    "pdf_a042f514d9.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "健康": {
+   "img": "1_32db3a4c68.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "永远": {
+   "img": "1_00fcaf8729.png",
+   "alts": [
+    "72_3a0a57f8f5.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "懂": {
+   "img": "1_cab6ec76a3.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "翱翔": {
+   "img": "1_ef5d633595.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "一": {
+   "img": "1_629ac8d826.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "某": {
+   "img": "1_0dda4d175c.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "那": {
+   "img": "1_ca47ffbeee.png",
+   "alts": [
+    "27_2eb47563fa.jpeg",
+    "pdf_6e68c743f8.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "温暖": {
+   "img": "1_27b9defa69.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "根源": {
+   "img": "1_fa5f86dc85.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "坚强": {
+   "img": "1_03b11c8459.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "善良": {
+   "img": "1_e5f0754ec1.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "轻": {
+   "img": "1_f5d5406e3f.png",
+   "alts": [
+    "164_7fd392ef09.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "重": {
+   "img": "1_9d727eafce.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "不知道": {
+   "img": "1_170611ce36.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "结果": {
+   "img": "1_304c50fb81.png",
+   "alts": [
+    "pdf_386f803d27.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "考虑": {
+   "img": "1_d92d93981e.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "虔诚": {
+   "img": "1_58cfd3674c.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "美化": {
+   "img": "1_db47124e61.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "懦弱": {
+   "img": "1_86499a7ad8.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "初": {
+   "img": "1_66feb93785.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "回头": {
+   "img": "1_949bc9a0c6.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "对于": {
+   "img": "1_a4adcd1903.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "勇敢": {
+   "img": "1_d3f4f67cbd.png",
+   "alts": [
+    "16_396bd7c235.jpeg",
+    "90_c3559fa70f.jpeg",
+    "6_babde19700.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "山": {
+   "img": "6_bd540edb6e.jpeg",
+   "alts": [
+    "67_c97d42e253.jpeg",
+    "162_2cc5cb6e74.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "河": {
+   "img": "7_34feadb682.jpeg",
+   "alts": [
+    "68_cee0e4fe67.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "历史": {
+   "img": "47_e548a99970.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "声音": {
+   "img": "2_01c3dd7b42.png",
+   "alts": [
+    "pdf_66f1ee1651.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "照": {
+   "img": "14_ac9e044c61.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "你们": {
+   "img": "15_9108aba207.jpeg",
+   "alts": [
+    "70_04f57f4249.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "一生": {
+   "img": "91_dac198f1d1.jpeg",
+   "alts": [
+    "91_dac198f1d1.jpeg",
+    "pdf_c33c3c1cb9.jpeg",
+    "17_b8fa2acd73.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": "同一词两行不同主图已合并，见清理记录"
+  },
+  "种": {
+   "img": "3_e1f36f6f3d.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "花": {
+   "img": "9_0b0b92b7e7.jpeg",
+   "alts": [
+    "110_c73854738f.jpeg",
+    "pdf_6b9da3be4f.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": "重复体（花++）图，原为独立词条（花++，图 pdf_6b9da3be4f.jpeg）"
+  },
+  "喂": {
+   "img": "2_dec98e56ed.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "马": {
+   "img": "18_be1b42f84e.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "月亮": {
+   "img": "20_40027a4eaa.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "守护": {
+   "img": "3_965aabf706.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "耕": {
+   "img": "4_3ba9b34fe5.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "田": {
+   "img": "23_89d66c826b.jpeg",
+   "alts": [
+    "115_17a67dd596.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "家": {
+   "img": "24_7fe3153d17.jpeg",
+   "alts": [
+    "10_a9aa3c2aca.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "变": {
+   "img": "25_a68460e6a7.jpeg",
+   "alts": [
+    "pdf_0d66479fff.jpeg",
+    "pdf_6d2ca40201.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "沙": {
+   "img": "26_95b2caa78a.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "梦想": {
+   "img": "28_f7d3d4708b.jpeg",
+   "alts": [
+    "pdf_37321a1ab0.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "青春": {
+   "img": "29_496723c051.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "珍惜": {
+   "img": "31_857aa74413.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "来不及": {
+   "img": "4_8e9301dd8c.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "狂风": {
+   "img": "33_95867e5577.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "牺牲": {
+   "img": "63_04d179acb5.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "如果": {
+   "img": "35_34f6898329.jpeg",
+   "alts": [
+    "56_a7a667f1ec.jpeg",
+    "pdf_8dbf2ea0f9.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "黄昏": {
+   "img": "36_e8ba2a8f57.jpeg",
+   "alts": [
+    "131_6ca7613fec.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "问": {
+   "img": "38_d5110f7f90.jpeg",
+   "alts": [
+    "40_c831f2c2dd.jpeg",
+    "4_86dd1fa96a.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "姓名": {
+   "img": "39_48b72948cd.jpeg",
+   "alts": [
+    "135_bd5c170fce.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "年龄": {
+   "img": "44_30f6a44f74.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "走": {
+   "img": "5_d72ff35bb1.png",
+   "alts": [
+    "pdf_5f0d5bbde0.png",
+    "pdf_ac8597141e.png",
+    "pdf_8c60c90c79.png",
+    "pdf_95e5e8f8e4.png",
+    "pdf_360fb2bf6f.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "田野": {
+   "img": "45_b74217acd1.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "用": {
+   "img": "46_31c039c34a.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "青": {
+   "img": "29_496723c051.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "树": {
+   "img": "48_f9de5159b9.jpeg",
+   "alts": [
+    "7_452e61d55d.png",
+    "pdf_ea2adf6280.jpeg",
+    "pdf_66efc3da71.jpeg",
+    "pdf_ea0627ec24.png",
+    "pdf_3bb3a3a180.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": "重复体（树++）图，原为独立词条（树++，图 pdf_3bb3a3a180.jpeg）"
+  },
+  "影": {
+   "img": "49_292bcd6a5f.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "清晨": {
+   "img": "57_5438fbeffe.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "致敬": {
+   "img": "61_a2971e5520.jpeg",
+   "alts": [
+    "106_bff2efde02.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "邀请": {
+   "img": "66_09475662e8.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "繁荣": {
+   "img": "65_6421fbba4d.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "时代": {
+   "img": "173_4c9f985aeb.jpeg",
+   "alts": [
+    "102_5c2a870d6b.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "记": {
+   "img": "69_794bcdfa29.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "捧": {
+   "img": "71_ee70a2196a.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "清澈": {
+   "img": "73_0d9ce94715.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "春": {
+   "img": "74_4159a9d844.jpeg",
+   "alts": [
+    "pdf_e5ff908eb1.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "回首": {
+   "img": "78_16bf050158.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "迎风": {
+   "img": "10_548f463257.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "小孩": {
+   "img": "82_71008ee56b.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "玩耍": {
+   "img": "8_78dc2a4cc1.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "笑": {
+   "img": "84_b5b113c206.jpeg",
+   "alts": [
+    "pdf_3db6e32db0.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "等": {
+   "img": "86_c45fcd1388.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "唱歌": {
+   "img": "93_c0651c9e89.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "防守": {
+   "img": "94_1ba7b91efa.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "城市": {
+   "img": "5_84c1ee26a3.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "战斗": {
+   "img": "95_4ebf0c0dfe.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "请": {
+   "img": "103_2add310af5.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "雕刻": {
+   "img": "105_09c955dcba.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "天空": {
+   "img": "76_ea80b4812a.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "写": {
+   "img": "111_1e38a3c085.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "信": {
+   "img": "112_703c5d7e65.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "麦": {
+   "img": "114_d94d581813.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "霞": {
+   "img": "117_74a5f29314.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "街道": {
+   "img": "122_a8ef1d9190.jpeg",
+   "alts": [
+    "pdf_d679b8d836.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "月": {
+   "img": "123_c5eb054b38.jpeg",
+   "alts": [
+    "pdf_1b5bddc9b2.jpeg",
+    "pdf_5535bdebb2.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "焰火": {
+   "img": "124_3cf088ad60.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "眼": {
+   "img": "127_0502a13ddc.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "燕子": {
+   "img": "129_8689f536fa.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "呼唤": {
+   "img": "4_86dd1fa96a.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "回来": {
+   "img": "138_a7dc0ca4f4.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "洗": {
+   "img": "139_0a262b428b.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "疲倦": {
+   "img": "180_c59a524d82.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "风景": {
+   "img": "143_dd9f0be243.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "和": {
+   "img": "7_f1319b2c91.png",
+   "alts": [
+    "pdf_10475a74e9.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "朋友": {
+   "img": "146_1f4203c90c.jpeg",
+   "alts": [
+    "pdf_ea686737b3.jpeg",
+    "pdf_cfa96d19e7.jpeg",
+    "pdf_0babd4f1ca.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "蝉": {
+   "img": "148_316e840d20.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "黎明": {
+   "img": "79_aad73c9a7b.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "梧桐": {
+   "img": "118_f140c92815.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "醒": {
+   "img": "155_813e4f12da.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "光明": {
+   "img": "159_e15c4c69f8.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "投奔": {
+   "img": "158_414c44e338.jpeg",
+   "alts": [
+    "8_737f48cb98.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "前程": {
+   "img": "163_46074dcca8.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "人民": {
+   "img": "160_32a512400f.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "英雄": {
+   "img": "161_1c497959e9.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "永垂不朽": {
+   "img": "41_0395e703c5.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "咱俩": {
+   "img": "pdf_4bf8864170.jpeg",
+   "alts": [
+    "pdf_aec6f46a82.jpeg",
+    "pdf_c0a2963959.jpeg",
+    "pdf_ffe40aaa11.jpeg",
+    "pdf_6ef55ee8a1.jpeg",
+    "pdf_8d5d3b1e34.jpeg",
+    "pdf_5b7ea7621f.jpeg",
+    "pdf_83defb4d36.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "人生": {
+   "img": "pdf_139919b281.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "不同": {
+   "img": "pdf_4810dcfbad.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "从": {
+   "img": "pdf_fac867a24f.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "路": {
+   "img": "pdf_c0b144705c.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "陌生": {
+   "img": "pdf_82d48faf81.jpeg",
+   "alts": [
+    "pdf_7bebbcf83b.jpeg",
+    "pdf_f72acf0f37.jpeg",
+    "pdf_0584d6bf6f.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "相遇": {
+   "img": "pdf_be8e782263.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "偶然": {
+   "img": "pdf_984a0ffa3a.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "为什么现在": {
+   "img": "pdf_78643a1804.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "晚": {
+   "img": "pdf_2d87fd1e8a.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "林": {
+   "img": "pdf_cb30d2f792.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "一样": {
+   "img": "pdf_4a687ef7b0.jpeg",
+   "alts": [
+    "pdf_06987f0884.jpeg",
+    "pdf_35924850bd.jpeg",
+    "pdf_1a024c1ce6.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "儿童": {
+   "img": "pdf_82cd3d07fb.jpeg",
+   "alts": [
+    "pdf_6fffef2130.jpeg",
+    "pdf_b6782a216a.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "哭": {
+   "img": "pdf_29bac20005.jpeg",
+   "alts": [
+    "pdf_970a4960c1.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": "重复体（哭++）图，原为独立词条（哭++，图 pdf_970a4960c1.jpeg）"
+  },
+  "是": {
+   "img": "pdf_756f305489.jpeg",
+   "alts": [
+    "pdf_9e16975698.jpeg",
+    "pdf_9381c11810.jpeg",
+    "pdf_fc77a519ce.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "旅行": {
+   "img": "pdf_688a6b014a.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "落": {
+   "img": "pdf_52d079cfdb.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "世界": {
+   "img": "pdf_36220e4d06.jpeg",
+   "alts": [
+    "pdf_08cc989c79.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "靠近": {
+   "img": "pdf_3212163f78.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "经历": {
+   "img": "pdf_20296cada6.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "顺遂": {
+   "img": "pdf_f17e0be4a2.jpeg",
+   "alts": [
+    "pdf_aced5538e6.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "挫折": {
+   "img": "pdf_aced5538e6.jpeg",
+   "alts": [
+    "pdf_3f9eb5eba6.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "光": {
+   "img": "pdf_5535bdebb2.jpeg",
+   "alts": [
+    "pdf_8941965ec4.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "寂静": {
+   "img": "pdf_8941965ec4.jpeg",
+   "alts": [
+    "pdf_1b5bddc9b2.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "影响": {
+   "img": "pdf_877070237f.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "感谢": {
+   "img": "pdf_fd0107c9b6.png",
+   "alts": [
+    "pdf_8818f1f287.jpeg",
+    "pdf_47f5e5d9de.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "命运": {
+   "img": "pdf_e6504e9dd4.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "给": {
+   "img": "pdf_6f06b4d365.jpeg",
+   "alts": [
+    "pdf_387065b2db.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "情感": {
+   "img": "pdf_5c1cb179f8.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "喜欢": {
+   "img": "pdf_776dad1541.jpeg",
+   "alts": [
+    "pdf_23ce776502.jpeg",
+    "pdf_853d66fded.jpeg",
+    "pdf_ea2adf6280.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "会": {
+   "img": "pdf_35924850bd.jpeg",
+   "alts": [
+    "pdf_23ce776502.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "岁月你": {
+   "img": "pdf_409bdb031f.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "了解": {
+   "img": "pdf_47f5e5d9de.jpeg",
+   "alts": [
+    "pdf_a6e38000ab.jpeg",
+    "pdf_8fa6fbb7a0.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "坐": {
+   "img": "pdf_e7d9003d73.jpeg",
+   "alts": [
+    "pdf_fd0107c9b6.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "梦": {
+   "img": "pdf_6646a8280d.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "寒冷": {
+   "img": "pdf_d179f141f7.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "冰": {
+   "img": "pdf_d34b946883.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "收获": {
+   "img": "pdf_da16403073.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "现在": {
+   "img": "pdf_2d87fd1e8a.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "倾诉": {
+   "img": "pdf_fb97c17897.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "深": {
+   "img": "pdf_3ee6d1ba82.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "雨": {
+   "img": "pdf_893594ed21.jpeg",
+   "alts": [
+    "pdf_515534d0b2.png",
+    "pdf_3739010d75.jpeg",
+    "pdf_6a1fbd803c.png",
+    "pdf_dc9a5acd97.png",
+    "pdf_4d3e6bada4.png",
+    "pdf_94f6e0f6ed.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "所有": {
+   "img": "pdf_9fe4b46786.jpeg",
+   "alts": [
+    "pdf_78dbed0eb4.png",
+    "pdf_8a26336cda.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "顺利": {
+   "img": "pdf_b6e0b5bd27.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "流浪": {
+   "img": "pdf_905c671339.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "祝": {
+   "img": "pdf_36040ad49d.jpeg",
+   "alts": [
+    "pdf_4a8c0525d1.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "你感情": {
+   "img": "pdf_5f54b4ff37.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "亲爱": {
+   "img": "pdf_dbfcc2e4e6.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "或者": {
+   "img": "pdf_50ec87aa4d.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "爱人": {
+   "img": "pdf_391c94ed31.jpeg",
+   "alts": [
+    "pdf_c1ff388027.png",
+    "pdf_b6782a216a.jpeg",
+    "pdf_07a2e94bd1.jpeg",
+    "pdf_11ab5e27a3.jpeg",
+    "pdf_d92ed3cb41.jpeg",
+    "pdf_95544bf446.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "岁月我": {
+   "img": "pdf_174dda2832.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "好": {
+   "img": "pdf_8dd86d59cc.jpeg",
+   "alts": [
+    "pdf_a34333020d.jpeg",
+    "pdf_66efc3da71.jpeg",
+    "pdf_1b4f4d7fb2.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "自己": {
+   "img": "pdf_081eb8643c.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "难受": {
+   "img": "pdf_c8b4800fe9.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "不论": {
+   "img": "pdf_cbc27f4c65.jpeg",
+   "alts": [
+    "pdf_5ff46a702f.jpeg",
+    "pdf_07a6520d99.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "也": {
+   "img": "pdf_0bd4a68110.jpeg",
+   "alts": [
+    "pdf_499da63eaf.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "分手": {
+   "img": "pdf_00fa6c2735.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "未来": {
+   "img": "pdf_8b56f9a5ce.jpeg",
+   "alts": [
+    "pdf_ba6a66f41b.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "要求": {
+   "img": "pdf_96917567ab.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "恋爱": {
+   "img": "pdf_19cc7a46b9.jpeg",
+   "alts": [
+    "pdf_8ae29eb29c.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "旅游": {
+   "img": "pdf_0848309082.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "门": {
+   "img": "pdf_c1c39d9738.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "最后": {
+   "img": "pdf_155a3c087b.jpeg",
+   "alts": [
+    "pdf_ca177439d2.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "一定": {
+   "img": "pdf_09d859cbdc.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "抱": {
+   "img": "pdf_456e0706fd.jpeg",
+   "alts": [
+    "pdf_527e93917d.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "保留": {
+   "img": "pdf_5f68fc783c.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "分别": {
+   "img": "pdf_1f61daf2e8.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "一边": {
+   "img": "pdf_f164b368b9.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "享受": {
+   "img": "pdf_d33ad6fa2c.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "十年": {
+   "img": "pdf_45595f707f.jpeg",
+   "alts": [
+    "pdf_62081b428a.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "以前": {
+   "img": "pdf_226dd30f4c.jpeg",
+   "alts": [
+    "pdf_46026b099a.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "认识": {
+   "img": "pdf_bc915be64c.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "一起": {
+   "img": "pdf_9381c11810.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "以后": {
+   "img": "pdf_e69232bc42.jpeg",
+   "alts": [
+    "pdf_d77e22d72f.jpeg",
+    "pdf_c003655b04.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "可以": {
+   "img": "pdf_d2df41f3c7.jpeg",
+   "alts": [
+    "pdf_cb6758cd25.png",
+    "87_416d930163.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": "疑问表情版（可以？）图，原为独立词条（可以？，图 87_416d930163.jpeg）"
+  },
+  "互相": {
+   "img": "pdf_6bcc88aeb0.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "问候": {
+   "img": "pdf_58e9e7eab6.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "温柔": {
+   "img": "pdf_7c8042f0dd.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "理由": {
+   "img": "pdf_d728ec9df8.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "找": {
+   "img": "pdf_f5d739ae18.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "情人": {
+   "img": "pdf_6c893010bc.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "难免": {
+   "img": "pdf_9677d62a1c.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "友谊": {
+   "img": "pdf_8c1ebac300.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "成年累月": {
+   "img": "pdf_e005f9ba03.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "才": {
+   "img": "pdf_1a4fe8e312.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "因为": {
+   "img": "pdf_6142be6dea.jpeg",
+   "alts": [
+    "pdf_6c8626c5be.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "别人": {
+   "img": "pdf_8e59bc80b9.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "风吹": {
+   "img": "pdf_5ee98defd9.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "叶子": {
+   "img": "pdf_b172e0b698.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "落下": {
+   "img": "pdf_3c6ed61752.png",
+   "alts": [
+    "pdf_af3f4d03aa.png",
+    "pdf_0b30d4847c.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "生长": {
+   "img": "pdf_927aa7bc57.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "花蕾": {
+   "img": "pdf_eea1c5d710.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "出现": {
+   "img": "pdf_dbd01aa669.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "突然": {
+   "img": "pdf_803b8e04b2.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "感觉": {
+   "img": "pdf_929dfc288e.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "孤独": {
+   "img": "pdf_ac8597141e.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "告别": {
+   "img": "pdf_0b3a8f6fb4.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "季节": {
+   "img": "pdf_09e01587bf.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "变换": {
+   "img": "pdf_6d95ac1c31.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "一直": {
+   "img": "pdf_59345329f7.png",
+   "alts": [
+    "pdf_dc9a5acd97.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "但是": {
+   "img": "pdf_4ee1968346.jpeg",
+   "alts": [
+    "pdf_5ec3bfc5ae.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "坚决": {
+   "img": "pdf_2f87427ac0.jpeg",
+   "alts": [
+    "pdf_d14115bfec.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "欠缺": {
+   "img": "pdf_d14115bfec.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "寂寞": {
+   "img": "pdf_9f8564c9db.png",
+   "alts": [
+    "pdf_51653aaf0d.png",
+    "pdf_ca3019df21.jpeg"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "太阳": {
+   "img": "pdf_c805534f77.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "照射": {
+   "img": "pdf_fc097b1cbf.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "海": {
+   "img": "pdf_95e5e8f8e4.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "边界": {
+   "img": "pdf_147dc27bad.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "遥望": {
+   "img": "pdf_b8a7093042.jpeg",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "热闹": {
+   "img": "pdf_b075565655.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "热烈": {
+   "img": "pdf_019546a0d4.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "记忆": {
+   "img": "pdf_13108d9e2f.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "黄": {
+   "img": "pdf_02e584e26b.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "叶": {
+   "img": "pdf_a0bebcac2d.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "窗": {
+   "img": "pdf_d3c2d3147c.png",
+   "alts": [
+    "pdf_83b1e1d18e.png",
+    "pdf_bf0957cc3e.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "外面": {
+   "img": "pdf_3c6ed61752.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "难过": {
+   "img": "pdf_24b92e0415.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "恩爱": {
+   "img": "pdf_8ae29eb29c.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "逐渐": {
+   "img": "pdf_ea538ae65c.jpeg",
+   "alts": [
+    "pdf_8fa6fbb7a0.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "凋谢": {
+   "img": "pdf_51255f73c5.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "少": {
+   "img": "pdf_e44621e022.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "冷": {
+   "img": "pdf_f35f9968ae.jpeg",
+   "alts": [
+    "pdf_53a5d2e831.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "中": {
+   "img": "pdf_b172e0b698.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "脱离": {
+   "img": "pdf_189f465d1c.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "外": {
+   "img": "pdf_53d0ebbb7a.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "天气": {
+   "img": "pdf_bf0957cc3e.png",
+   "alts": [
+    "pdf_a6b6f4d166.png",
+    "pdf_5d65fdaa53.png",
+    "pdf_f12608baa5.png",
+    "pdf_b60da38eac.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "陪": {
+   "img": "pdf_0605d584e0.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "哭泣": {
+   "img": "pdf_54c38d10c1.png",
+   "alts": [
+    "pdf_3739010d75.jpeg",
+    "pdf_965b92e189.png",
+    "pdf_b768dd454c.png",
+    "pdf_ebe5d4445f.png",
+    "pdf_5042936690.png",
+    "pdf_ec4e844b02.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "故事": {
+   "img": "pdf_6eb0cdcd16.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "揭晓": {
+   "img": "pdf_d49150c652.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "流": {
+   "img": "pdf_5ee6e29687.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "学习": {
+   "img": "pdf_c0acc860da.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "放弃": {
+   "img": "pdf_233529e25e.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "呼吸": {
+   "img": "pdf_9853fbcb0e.png",
+   "alts": [
+    "pdf_6260df63a0.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "雨水": {
+   "img": "pdf_7e652fdccd.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "渗透": {
+   "img": "pdf_e9e873c38a.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "里面": {
+   "img": "pdf_756687eebe.png",
+   "alts": [
+    "pdf_4423408e09.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "透明": {
+   "img": "pdf_83f98fdd22.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "房子": {
+   "img": "pdf_a423233341.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "相信": {
+   "img": "pdf_331837e149.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "将来": {
+   "img": "pdf_1fb9aa8831.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "彩虹": {
+   "img": "pdf_1010b0eb2a.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "空气": {
+   "img": "pdf_83b1e1d18e.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "窒息": {
+   "img": "pdf_5f8cf88d99.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "万": {
+   "img": "pdf_670b152249.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "分开": {
+   "img": "pdf_f4d78c8832.png",
+   "alts": [
+    "pdf_f4d78c8832.png"
+   ],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": "原图为「分开；我」两词合图，暂归入「分开」备选，待人工拆分（分开；我，图 pdf_f4d78c8832.png）"
+  },
+  "渐渐": {
+   "img": "pdf_841fdd98ff.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  },
+  "安静": {
+   "img": "pdf_663e027ed5.png",
+   "alts": [],
+   "source": {
+    "type": "lecture",
+    "registry_id": "lecture_notes",
+    "files": [
+     "整理讲义"
+    ],
+    "checked_at": "2026-12-06"
+   },
+   "review_status": "needs_review",
+   "gloss": "",
+   "aliases": [],
+   "notes": ""
+  }
+ }
+}

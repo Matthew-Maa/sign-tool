@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>手语讲义</title>
+<script src="vendor/docx-8.5.0.umd.js"></script>
+<style>
+:root{--primary:#2f6f4f;--primary-d:#24573e;--warn:#e8833a;--danger:#c0504d;--bg:#f4f6f4;--card:#fff;--border:#dde3de;--text:#2b332e;--muted:#6f7a72;--blue:#4a6fa5;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:15px;}
+header{background:linear-gradient(135deg,var(--primary),var(--primary-d));color:#fff;padding:20px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+header h1{font-size:22px;font-weight:700;letter-spacing:1px;}
+header .stats{margin-left:auto;font-size:15px;background:rgba(255,255,255,.16);padding:6px 16px;border-radius:20px;}
+header .stats b{color:#ffd9a8;font-size:17px;}
+nav{display:flex;background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:50;}
+nav button{flex:1;padding:14px 8px;border:none;background:none;font-size:15px;cursor:pointer;color:var(--muted);border-bottom:3px solid transparent;font-family:inherit;}
+nav button.active{color:var(--primary);border-bottom-color:var(--primary);font-weight:600;}
+main{max-width:1180px;margin:22px auto;padding:0 16px 70px;}
+section{display:none;}
+section.active{display:block;}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:22px;margin-bottom:16px;}
+.card h2{font-size:17px;margin-bottom:12px;color:var(--primary-d);font-weight:600;}
+label{display:block;font-size:14px;color:var(--muted);margin:12px 0 5px;}
+input[type=text],input[type=date],textarea,select{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:6px;font-size:15px;font-family:inherit;background:#fff;color:var(--text);}
+textarea{min-height:180px;resize:vertical;line-height:1.9;}
+.btn{display:inline-block;padding:10px 22px;border:none;border-radius:6px;background:var(--primary);color:#fff;font-size:15px;cursor:pointer;margin:8px 8px 0 0;font-family:inherit;}
+.btn:hover{background:var(--primary-d);}
+.btn.ghost{background:#fff;color:var(--primary);border:1px solid var(--primary);}
+.btn.ghost:hover{background:#f2f7f3;}
+.btn.warn{background:var(--warn);}
+.btn.small{padding:5px 12px;font-size:14px;margin:3px;}
+.btn:disabled{opacity:.45;cursor:not-allowed;}
+.note{font-size:15px;color:var(--muted);margin:8px 0;}
+.note.bad{color:var(--danger);}
+.banner{display:none;background:#fff4e8;border:1px solid #f0c9a0;color:#8a4b16;padding:12px 16px;border-radius:8px;margin:0 16px 12px;font-size:15px;}
+.banner.show{display:block;}
+.search-row{display:flex;gap:10px;align-items:center;}
+.search-row input{flex:1;}
+.search-row .btn{margin:0;white-space:nowrap;}
+#searchResults{margin-top:14px;}
+.song-item{display:flex;justify-content:space-between;gap:12px;align-items:baseline;width:100%;text-align:left;background:#fff;border:1px solid var(--border);border-radius:8px;padding:12px 16px;margin-bottom:8px;cursor:pointer;font-family:inherit;font-size:15px;color:var(--text);}
+.song-item:hover{border-color:var(--primary);background:#f7faf8;}
+.song-title{font-weight:600;}
+.song-artist{color:var(--muted);font-size:14px;}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#fff;border:1px solid var(--border);border-radius:10px;padding:12px 16px;margin-bottom:16px;position:sticky;top:49px;z-index:40;}
+.toolbar label{display:inline-flex;align-items:center;gap:6px;margin:0;font-size:14px;color:var(--text);}
+.toolbar .summary{font-size:14px;color:var(--muted);}
+.toolbar .grow{flex:1;}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start;}
+@media(max-width:900px){.workspace{grid-template-columns:1fr;}.todo-panel{position:static!important;}}
+.line-card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px;margin-bottom:12px;}
+.line-card.todo{border-color:#f0b27a;}
+.lyric-row{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap;}
+.lyric-row input{flex:1;min-width:180px;font-weight:600;}
+.badge{font-size:13px;padding:3px 10px;border-radius:10px;white-space:nowrap;font-weight:600;}
+.badge.empty{background:#fdeee0;color:#a45c1e;}
+.badge.dup{background:#e8eef9;color:var(--blue);}
+.badge.ok{background:#e5f3ec;color:var(--primary);}
+.badge.manual{background:#eef3fb;color:var(--blue);}
+.tokens{display:flex;flex-wrap:wrap;gap:10px;}
+.token{border:1px solid var(--border);border-radius:8px;padding:5px;text-align:center;cursor:pointer;width:94px;position:relative;background:#fff;}
+.token img{width:100%;height:62px;object-fit:contain;border-radius:4px;background:#fafbfa;display:block;}
+.token .w{font-size:14px;margin-top:3px;word-break:break-all;}
+.token:hover{box-shadow:0 2px 8px rgba(0,0,0,.12);}
+.token.unmatched{border:1px dashed var(--warn);background:#fffaf5;}
+.token.unmatched .w{color:var(--danger);font-size:16px;font-weight:700;}
+.token.skip{border-style:dashed;background:#fafafa;}
+.token.skip .w{color:var(--muted);text-decoration:line-through;}
+.token.pending{border-color:#b9c0ba;background:#f7f8f7;}
+.token.manual{border-color:var(--blue);background:#f7f9fd;}
+.token .ph{height:62px;display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--muted);background:#f1f3f1;border-radius:4px;}
+.token .tag{position:absolute;top:-8px;right:-6px;font-size:11px;background:var(--blue);color:#fff;border-radius:6px;padding:0 6px;}
+.token .ops{display:none;position:absolute;left:50%;transform:translateX(-50%);top:3px;gap:3px;z-index:5;}
+.token:hover .ops{display:flex;}
+.token .ops button{font-size:11px;padding:2px 7px;border:none;border-radius:4px;background:#333;color:#fff;cursor:pointer;font-family:inherit;}
+.sep{color:var(--muted);align-self:flex-end;padding-bottom:10px;}
+.todo-panel{position:sticky;top:118px;background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px;}
+.todo-panel h3{font-size:16px;color:var(--primary-d);margin-bottom:10px;font-weight:600;}
+.todo-item{display:block;width:100%;text-align:left;border:1px solid #f0d8c2;background:#fffaf5;border-radius:8px;padding:10px 12px;margin-bottom:8px;cursor:pointer;font-size:14px;font-family:inherit;color:var(--text);}
+.todo-item:hover{border-color:var(--warn);}
+.todo-item .ctx{display:block;color:var(--muted);margin-top:2px;font-size:14px;}
+.todo-empty{font-size:15px;color:var(--primary);background:#eef7f1;border-radius:8px;padding:12px;}
+.modal-mask{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:100;align-items:center;justify-content:center;padding:16px;}
+.modal-mask.show{display:flex;}
+.modal{background:#fff;border-radius:12px;padding:24px;max-width:760px;width:100%;max-height:88vh;overflow:auto;}
+.modal h3{margin-bottom:8px;color:var(--primary-d);font-size:18px;font-weight:600;}
+.modal .target{background:#f7f8f7;border:1px solid var(--border);border-radius:8px;padding:10px 12px;margin:12px 0;font-size:15px;}
+.dict-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:10px;}
+.dict-item{border:1px solid var(--border);border-radius:8px;padding:5px;text-align:center;cursor:pointer;background:#fff;}
+.dict-item img{width:100%;height:58px;object-fit:contain;display:block;}
+.dict-item .w{font-size:14px;}
+.dict-item:hover{border-color:var(--primary);}
+.dict-item .st{display:inline-block;font-size:12px;padding:1px 6px;border-radius:6px;margin-top:3px;}
+.st-approved{background:#e5f3ec;color:var(--primary);}
+.st-source_checked{background:#e8f1ee;color:#3d6b55;}
+.st-needs_review{background:#fdeee0;color:#a45c1e;}
+.st-missing_media{background:#eee;color:#666;}
+.cand{border:1px solid var(--border);border-radius:8px;padding:12px;margin-bottom:10px;display:flex;gap:12px;align-items:center;}
+.cand img{width:70px;height:56px;object-fit:contain;background:#fafbfa;border-radius:4px;}
+.cand .body{flex:1;min-width:0;}
+.cand .term{font-weight:600;font-size:16px;}
+.cand .reason{font-size:14px;color:var(--muted);margin-top:2px;}
+.cand .meta{font-size:14px;color:var(--muted);margin-top:3px;}
+.cand .actions{display:flex;flex-direction:column;gap:5px;}
+.qr-preview{max-width:180px;border:1px solid var(--border);border-radius:8px;margin-top:8px;}
+.toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#333;color:#fff;padding:11px 24px;border-radius:24px;font-size:14px;display:none;z-index:200;max-width:80%;}
+.toast.show{display:block;}
+.preflight{font-size:15px;line-height:2;background:#f7f9f8;border:1px solid var(--border);border-radius:8px;padding:14px;margin:12px 0;}
+.preflight b{color:var(--primary-d);}
+.preflight .bad{color:var(--danger);}
+@media(max-width:640px){body{font-size:15px}.token{width:78px}.token img,.token .ph{height:50px}.header .stats{width:100%;margin-left:0}}
+</style>
+</head>
+<body>
+<div class="banner" id="banner"></div>
+<header>
+  <h1>手语讲义</h1>
+  <span class="stats">待处理 <b id="statEmpty">0</b></span>
+</header>
+<nav>
+  <button data-step="1" class="active">新建</button>
+  <button data-step="2">歌词</button>
+  <button data-step="3">匹配</button>
+  <button data-step="4">导出</button>
+  <button id="navDict">词库</button>
+</nav>
+<main>
+  <section id="step1" class="active">
+    <div class="card">
+      <h2>新建讲义</h2>
+      <label for="newSong">歌曲名</label>
+      <input type="text" id="newSong" placeholder="歌名">
+      <button class="btn" id="btnNew">新建</button>
+    </div>
+    <div class="card" id="draftCard">
+      <h2>草稿</h2>
+      <div id="autosaveInfo"></div>
+      <button class="btn ghost" id="btnImport">导入工程文件</button>
+      <input type="file" id="importFile" accept=".json" style="display:none">
+    </div>
+  </section>
+
+  <section id="step2">
+    <div class="card">
+      <h2>搜索歌词</h2>
+      <div class="search-row">
+        <input type="text" id="searchQ" placeholder="歌名 或 歌名 歌手">
+        <button class="btn" id="btnSearch">搜索</button>
+      </div>
+      <div id="searchResults"></div>
+    </div>
+    <div class="card">
+      <h2>粘贴歌词</h2>
+      <textarea id="manualLyrics" placeholder="每行一句"></textarea>
+      <div>
+        <button class="btn ghost" id="btnLrc">选择文件</button>
+        <button class="btn" id="btnUseManual">使用这份歌词</button>
+      </div>
+      <input type="file" id="lrcFile" accept=".lrc,.txt" style="display:none">
+    </div>
+  </section>
+
+  <section id="step3">
+    <div class="toolbar">
+      <button class="btn small" id="btnReMatch">重新匹配</button>
+      <label><input type="checkbox" id="filterTodo"> 只看待处理</label>
+      <label><input type="checkbox" id="omitRepeat"> 重复句只留歌词</label>
+      <span class="summary" id="matchSummary"></span>
+      <span class="grow"></span>
+      <button class="btn small ghost" id="btnClearEdits">清除修改</button>
+      <button class="btn small ghost" id="btnAddLine">加一行</button>
+    </div>
+    <div class="workspace">
+      <div id="lines"></div>
+      <aside class="todo-panel">
+        <h3>待处理 <span id="todoCount">0</span></h3>
+        <div id="todoList"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="step4">
+    <div class="card">
+      <h2>抬头信息</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 18px">
+        <div><label for="mSong">歌曲名</label><input type="text" id="mSong"></div>
+        <div><label for="mSinger">歌手</label><input type="text" id="mSinger"></div>
+        <div><label for="mTeacher">手语老师</label><input type="text" id="mTeacher"></div>
+        <div><label for="mTranslator">翻译者</label><input type="text" id="mTranslator"></div>
+        <div><label for="mDate">上课日期</label><input type="date" id="mDate"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>二维码</h2>
+      <button class="btn ghost" id="btnQr">上传图片</button>
+      <input type="file" id="qrFile" accept="image/*" style="display:none">
+      <div id="qrBox"></div>
+    </div>
+    <div class="card">
+      <h2>导出</h2>
+      <div class="preflight" id="preflight">还没有内容</div>
+      <button class="btn" id="btnDocx">导出 Word</button>
+      <button class="btn ghost" id="btnCsv">导出校对清单</button>
+      <button class="btn ghost" id="btnSaveJson">导出工程文件</button>
+    </div>
+  </section>
+</main>
+
+<div class="modal-mask" id="dictMask">
+  <div class="modal">
+    <h3>词库</h3>
+    <div id="dictStats"></div>
+    <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap">
+      <input type="text" id="dictSearch" placeholder="搜词" style="flex:1;min-width:160px">
+      <select id="dictStatus" style="width:auto">
+        <option value="all">全部</option>
+        <option value="needs_review">待校对</option>
+        <option value="source_checked">来源已核</option>
+        <option value="approved">已校对</option>
+        <option value="missing_media">待补资源</option>
+      </select>
+    </div>
+    <div id="dictList" class="dict-grid" style="margin-top:14px;max-height:40vh;overflow:auto"></div>
+    <div id="dictDetail" style="margin-top:12px"></div>
+    <div style="margin-top:18px;border-top:1px solid var(--border);padding-top:14px">
+      <h3 style="font-size:16px">添加新词</h3>
+      <div style="display:flex;gap:10px;margin-top:10px;flex-wrap:wrap">
+        <input type="text" id="newWord" placeholder="词" style="flex:1;min-width:110px">
+        <input type="text" id="newWordSource" placeholder="来源" style="flex:1;min-width:130px">
+        <button class="btn ghost small" id="btnWordImg">选择图片</button>
+        <input type="file" id="wordImgFile" accept="image/*" style="display:none">
+        <button class="btn small" id="btnAddWord">添加</button>
+      </div>
+      <div id="newWordPreview"></div>
+      <button class="btn small ghost" id="btnExportExtra" style="margin-top:10px">导出补充词库</button>
+    </div>
+    <button class="btn small" style="margin-top:16px" id="btnCloseDict">关闭</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="pickMask">
+  <div class="modal">
+    <h3 id="pickTitle">选词</h3>
+    <div id="pickAlts" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px"></div>
+    <input type="text" id="pickSearch" placeholder="搜词" style="margin-top:12px">
+    <div id="pickList" class="dict-grid" style="margin-top:12px;max-height:42vh;overflow:auto"></div>
+    <button class="btn small" style="margin-top:14px" id="btnClosePick">关闭</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="suggestMask">
+  <div class="modal">
+    <h3 id="suggestTitle">处理未匹配</h3>
+    <div class="target" id="suggestTarget"></div>
+    <div id="suggestNotice"></div>
+    <div id="suggestList"></div>
+    <div id="suggestEmpty"></div>
+    <div style="margin-top:16px;border-top:1px solid var(--border);padding-top:14px">
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <input type="text" id="manualWord" placeholder="手写一个词" style="flex:1;min-width:140px">
+        <button class="btn small ghost" id="btnManualUse">用这个词</button>
+      </div>
+      <div style="margin-top:10px">
+        <button class="btn small ghost" id="btnSkipSpan">这段不打</button>
+        <button class="btn small ghost" id="btnPickFromDict">从词库选</button>
+        <button class="btn small ghost" id="btnCloseSuggest">关闭</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="core/dict.js"></script>
+<script src="core/t2s-data.js"></script>
+<script src="core/t2s.js"></script>
+<script src="core/matcher.js"></script>
+<script src="core/providers.js"></script>
+<script src="core/project.js"></script>
+<script src="core/exporter.js"></script>
+<script src="core/lyrics-search.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
