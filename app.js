@@ -122,10 +122,11 @@
   }
 
   /* ---------------- 第③步：逐行 ---------------- */
-  function imgUrlOf(t) {
-    if (!t.img) return null;
-    return /^data:|^signs\//.test(t.img) ? t.img : 'signs/' + t.img;
+  function fileUrl(v) {
+    if (!v) return null;
+    return /^(data:|https?:|signs\/)/.test(v) ? v : 'signs/' + v;
   }
+  function imgUrlOf(t) { return fileUrl(t.img); }
   function statusLabelOf(term) {
     var e = term ? dict.get(term) : null;
     return e ? (dict.statusLabels[e.review_status] || e.review_status) : '';
@@ -133,9 +134,10 @@
   function sourceLineOf(term) {
     var e = term ? dict.get(term) : null;
     if (!e || !e.source) return '来源未登记';
-    var files = (e.source.files || []).join('、') || '来源未登记';
     var reg = e.source.registry_id && sources[e.source.registry_id];
-    return files + (reg ? '（' + reg.name + '）' : '');
+    var files = (e.source.files || []).join('、');
+    if (!files && reg) return reg.name;
+    return (files || '来源未登记') + (reg ? '（' + reg.name + '）' : '');
   }
 
   function tokenHTML(t, li) {
@@ -341,7 +343,7 @@
     }
     $('suggestEmpty').innerHTML = '';
     $('suggestList').innerHTML = res.candidates.map(function (c, k) {
-      var url = c.img ? (/^data:|^signs\//.test(c.img) ? c.img : 'signs/' + c.img) : null;
+      var url = fileUrl(c.img);
       var pic = url ? '<img src="' + esc(url) + '" loading="lazy" alt="">' : '<img alt="待补" style="background:#f1f3f1">';
       var src = c.source && c.source.files && c.source.files.length ? c.source.files.join('、') : (c.source && c.source.registry_id ? '外源' : '来源未登记');
       return '<div class="cand">' + pic +
@@ -424,7 +426,7 @@
     var e = term ? dict.get(term) : null;
     if (e && e.alts && e.alts.length) {
       $('pickAlts').innerHTML = '<div style="width:100%">备选图</div>' + e.alts.map(function (a) {
-        return '<div class="dict-item" data-alt="' + esc(a) + '"><img src="signs/' + esc(a) + '" loading="lazy"><div class="w">备选</div></div>';
+        return '<div class="dict-item" data-alt="' + esc(a) + '"><img src="' + esc(fileUrl(a)) + '" loading="lazy"><div class="w">备选</div></div>';
       }).join('');
       document.querySelectorAll('[data-alt]').forEach(function (d) { d.onclick = function () { applyPick(d.dataset.alt, term); }; });
     }
@@ -438,7 +440,7 @@
     var keys = dict.search(q, { limit: 120 });
     $('pickList').innerHTML = keys.map(function (w) {
       var e = dict.get(w);
-      var url = e.img ? (e.data ? e.img : 'signs/' + e.img) : null;
+      var url = fileUrl(e.img);
       var pic = url ? '<img src="' + esc(url) + '" loading="lazy">' : '<img alt="待补" style="background:#f1f3f1">';
       var st = e.review_status === 'missing_media' ? '<div class="st st-missing_media">待补</div>' : '';
       return '<div class="dict-item" data-w="' + esc(w) + '" title="' + esc(sourceLineOf(w)) + '">' + pic + '<div class="w">' + esc(w) + '</div>' + st + '</div>';
@@ -700,7 +702,7 @@
     var keys = dict.search(q, { status: $('dictStatus').value, limit: 300 });
     $('dictList').innerHTML = keys.map(function (w) {
       var e = dict.get(w);
-      var url = e.img ? (e.data ? e.img : 'signs/' + e.img) : null;
+      var url = fileUrl(e.img);
       var pic = url ? '<img src="' + esc(url) + '" loading="lazy">' : '<img alt="待补" style="background:#f1f3f1">';
       return '<div class="dict-item" data-w="' + esc(w) + '">' + pic + '<div class="w">' + esc(w) + '</div>' +
         '<div class="st st-' + esc(e.review_status) + '">' + esc(dict.statusLabels[e.review_status] || e.review_status) + '</div></div>';
@@ -714,8 +716,7 @@
     var reg = e.source && e.source.registry_id ? sources[e.source.registry_id] : null;
     var html = '<div style="border-top:1px solid var(--border);padding-top:8px">' +
       '<b>' + esc(w) + '</b> · ' + esc(dict.statusLabels[e.review_status] || e.review_status) +
-      '<br>来源：' + esc((e.source && (e.source.files || []).join('、')) || '未登记') +
-      (reg ? '（' + esc(reg.name) + '）' : '') +
+      '<br>来源：' + esc(sourceLineOf(w)) +
       '<br>备选图：' + e.alts.length + ' 张' + (e.gloss ? '<br>释义：' + esc(e.gloss) : '') +
       (e.notes ? '<br>备注：' + esc(e.notes) : '') +
       '<div style="margin-top:8px">教师终审：' +

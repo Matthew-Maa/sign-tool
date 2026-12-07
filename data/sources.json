@@ -3,15 +3,26 @@
   "updated_at": "2026-12-06",
   "note": "外部资源只登记来源与许可，不转载其内容。词条能否入库以能逐条核对为准；核对不了的不入库。",
   "sources": {
-    "lecture_notes": {
-      "name": "整理讲义",
-      "maintainer": "本项目维护者",
+    "team_lectures": {
+      "name": "团内讲义",
+      "maintainer": "芳草社手语特教团",
       "url": null,
       "accessed": "2026-12-06",
-      "license": "动作图取自公开手语词典/教材（手语动作属公开知识）；整理方做的是歌词翻译、选词与讲义拼接，按公开资源处理。",
+      "license": "动作图取自公开手语词典/教材（手语动作属公开知识）；团内做的是歌词翻译、选词与讲义拼接。2026-12-06 主人确认可按公开资源处理，允许随工具公开托管。",
       "fields": "歌词、手语词注释、动作示意图（docx/pdf 内页）",
       "status": "可用",
       "usable_for": "现有词库的唯一实际来源；新增词条须能指到具体讲义文件",
+      "adopted": true
+    },
+    "csl_dict_dataset": {
+      "name": "中国通用手语词典结构化数据集（含手势图）",
+      "maintainer": "GitHub 用户 tuzengji（开源社区整理）",
+      "url": "https://github.com/tuzengji/chinese-sign-language-dictionary",
+      "accessed": "2026-12-06",
+      "license": "非商业用途（学习/研究/无障碍）。数据集为《国家通用手语词典（全四册）》的衍生整理，原书版权归出版方；仓库声明禁止商业用途。",
+      "fields": "6699 幅手势图、6699 条打法文字描述、8687 条中文词义、拼音首字母分区",
+      "status": "可访问：仓库与图片可下载；已导入 6699 幅图与词义",
+      "usable_for": "扩充词库词条与动作图；每条带打法描述与来源登记",
       "adopted": true
     }
   }
